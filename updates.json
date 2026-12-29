@@ -1,16 +1,18 @@
 {
   "releases": {
-    "1.0.26": {
-      "release_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/tag/v1.0.26",
-      "base_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/download/v1.0.26/",
-      "checksums_file": "SHA256SUMS.txt"
+    "1.0.27": {
+      "release_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/tag/v1.0.27",
+      "base_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/download/v1.0.27/",
+      "checksums_file": "SHA256SUMS.txt",
+      "signature_file": "SHA256SUMS.txt.sig"
     }
   },
   "platforms": {
     "android": {
       "stable": {
-        "version": "1.0.26",
+        "version": "1.0.27",
         "mandatory": false,
+        "notes": "Signed in-app updates and release fixes.",
         "downloads": {
           "universal": {
             "file": "Ambus-VPN-Android-universal.apk"
@@ -27,8 +29,9 @@
         }
       },
       "latest": {
-        "version": "1.0.26",
+        "version": "1.0.27",
         "mandatory": false,
+        "notes": "Signed in-app updates and release fixes.",
         "downloads": {
           "universal": {
             "file": "Ambus-VPN-Android-universal.apk"
@@ -46,8 +49,9 @@
       }
     },
     "windows": {
-      "version": "1.0.26",
+      "version": "1.0.27",
       "mandatory": false,
+      "notes": "Signed in-app updates and release fixes.",
       "downloads": {
         "installer-x64": {
           "file": "Ambus-VPN-Windows-Setup-x64.exe"
@@ -58,8 +62,9 @@
       }
     },
     "macos": {
-      "version": "1.0.26",
+      "version": "1.0.27",
       "mandatory": false,
+      "notes": "Signed in-app updates and release fixes.",
       "downloads": {
         "installer": {
           "file": "Ambus-VPN-macOS.dmg"
@@ -70,8 +75,9 @@
       }
     },
     "linux": {
-      "version": "1.0.26",
+      "version": "1.0.27",
       "mandatory": false,
+      "notes": "Signed in-app updates and release fixes.",
       "downloads": {
         "amd64": {
           "file": "Ambus-VPN-Linux-amd64.tar.gz"
