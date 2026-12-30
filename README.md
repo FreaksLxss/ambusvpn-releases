@@ -3,6 +3,10 @@
 Public downloads for Ambus VPN. This repository contains release binaries
 only; the source code is not published here.
 
+## Credits
+
+Ambus VPN is a fork of [arman-vpn-client](https://github.com/armanlife/arman-vpn-client). Huge thanks to its author for the original work this project builds on.
+
 ## Download
 
 Latest release: https://github.com/FreaksLxss/ambusvpn-releases/releases/latest
