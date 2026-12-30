@@ -58,6 +58,18 @@
         }
       }
     },
+    "macos": {
+      "version": "2.0.14",
+      "mandatory": false,
+      "downloads": {
+        "installer": {
+          "file": "Ambus-VPN-macOS.dmg"
+        },
+        "archive": {
+          "file": "Ambus-VPN-macOS.tar.gz"
+        }
+      }
+    },
     "linux": {
       "version": "2.0.14",
       "mandatory": false,
