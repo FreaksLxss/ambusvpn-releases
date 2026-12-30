@@ -1,8 +1,8 @@
 {
   "releases": {
-    "2.0.11": {
-      "release_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/tag/v2.0.11",
-      "base_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/download/v2.0.11/",
+    "2.0.12": {
+      "release_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/tag/v2.0.12",
+      "base_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/download/v2.0.12/",
       "checksums_file": "SHA256SUMS.txt",
       "signature_file": "SHA256SUMS.txt.sig"
     }
@@ -10,7 +10,7 @@
   "platforms": {
     "android": {
       "stable": {
-        "version": "2.0.11",
+        "version": "2.0.12",
         "mandatory": false,
         "downloads": {
           "universal": {
@@ -28,7 +28,7 @@
         }
       },
       "latest": {
-        "version": "2.0.11",
+        "version": "2.0.12",
         "mandatory": false,
         "downloads": {
           "universal": {
@@ -47,7 +47,7 @@
       }
     },
     "windows": {
-      "version": "2.0.11",
+      "version": "2.0.12",
       "mandatory": false,
       "downloads": {
         "installer-x64": {
@@ -59,7 +59,7 @@
       }
     },
     "macos": {
-      "version": "2.0.11",
+      "version": "2.0.12",
       "mandatory": false,
       "downloads": {
         "installer": {
@@ -71,7 +71,7 @@
       }
     },
     "linux": {
-      "version": "2.0.11",
+      "version": "2.0.12",
       "mandatory": false,
       "downloads": {
         "amd64": {
