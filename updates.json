@@ -1,8 +1,8 @@
 {
   "releases": {
-    "2.0.8": {
-      "release_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/tag/v2.0.8",
-      "base_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/download/v2.0.8/",
+    "2.0.9": {
+      "release_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/tag/v2.0.9",
+      "base_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/download/v2.0.9/",
       "checksums_file": "SHA256SUMS.txt",
       "signature_file": "SHA256SUMS.txt.sig"
     }
@@ -10,7 +10,7 @@
   "platforms": {
     "android": {
       "stable": {
-        "version": "2.0.8",
+        "version": "2.0.9",
         "mandatory": false,
         "notes": "Ambus VPN 2.0: custom window frame, Appearance settings with Liquid Glass on/off basic mode, ping colors are back, gray connecting ring, settings scroll and Android update permission fixes.",
         "downloads": {
@@ -29,7 +29,7 @@
         }
       },
       "latest": {
-        "version": "2.0.8",
+        "version": "2.0.9",
         "mandatory": false,
         "notes": "Ambus VPN 2.0: custom window frame, Appearance settings with Liquid Glass on/off basic mode, ping colors are back, gray connecting ring, settings scroll and Android update permission fixes.",
         "downloads": {
@@ -49,7 +49,7 @@
       }
     },
     "windows": {
-      "version": "2.0.8",
+      "version": "2.0.9",
       "mandatory": false,
       "notes": "Ambus VPN 2.0: custom window frame, Appearance settings with Liquid Glass on/off basic mode, ping colors are back, gray connecting ring, settings scroll and Android update permission fixes.",
       "downloads": {
@@ -62,7 +62,7 @@
       }
     },
     "macos": {
-      "version": "2.0.8",
+      "version": "2.0.9",
       "mandatory": false,
       "notes": "Ambus VPN 2.0: custom window frame, Appearance settings with Liquid Glass on/off basic mode, ping colors are back, gray connecting ring, settings scroll and Android update permission fixes.",
       "downloads": {
@@ -75,7 +75,7 @@
       }
     },
     "linux": {
-      "version": "2.0.8",
+      "version": "2.0.9",
       "mandatory": false,
       "notes": "Ambus VPN 2.0: custom window frame, Appearance settings with Liquid Glass on/off basic mode, ping colors are back, gray connecting ring, settings scroll and Android update permission fixes.",
       "downloads": {
