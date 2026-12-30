@@ -1,8 +1,8 @@
 {
   "releases": {
-    "2.0.13": {
-      "release_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/tag/v2.0.13",
-      "base_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/download/v2.0.13/",
+    "2.0.14": {
+      "release_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/tag/v2.0.14",
+      "base_url": "https://github.com/FreaksLxss/ambusvpn-releases/releases/download/v2.0.14/",
       "checksums_file": "SHA256SUMS.txt",
       "signature_file": "SHA256SUMS.txt.sig"
     }
@@ -10,7 +10,7 @@
   "platforms": {
     "android": {
       "stable": {
-        "version": "2.0.13",
+        "version": "2.0.14",
         "mandatory": false,
         "downloads": {
           "universal": {
@@ -28,7 +28,7 @@
         }
       },
       "latest": {
-        "version": "2.0.13",
+        "version": "2.0.14",
         "mandatory": false,
         "downloads": {
           "universal": {
@@ -47,7 +47,7 @@
       }
     },
     "windows": {
-      "version": "2.0.13",
+      "version": "2.0.14",
       "mandatory": false,
       "downloads": {
         "installer-x64": {
@@ -58,20 +58,8 @@
         }
       }
     },
-    "macos": {
-      "version": "2.0.13",
-      "mandatory": false,
-      "downloads": {
-        "installer": {
-          "file": "Ambus-VPN-macOS.dmg"
-        },
-        "archive": {
-          "file": "Ambus-VPN-macOS.tar.gz"
-        }
-      }
-    },
     "linux": {
-      "version": "2.0.13",
+      "version": "2.0.14",
       "mandatory": false,
       "downloads": {
         "amd64": {
